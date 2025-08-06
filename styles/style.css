@@ -1,0 +1,247 @@
+* {
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Basis Grotesque Pro', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6, p {
+    margin: 0;
+}
+
+ul, ol {
+    margin: 0;
+}
+
+.container {
+    width: 1250px;
+    margin-right: auto;
+    margin-left: auto;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+/* header */ 
+
+.header {
+    background-color: #000D1F;
+    padding: 25px 0px 18px 0px;
+    display: flex;
+}
+
+.logo {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 400;
+    font-size: 29px;
+    line-height: 130%;
+    letter-spacing: 0%;
+    margin-left: 64px;
+    display: flex;
+    align-items: center;
+}
+
+.logo-text {
+    margin-left: 10px;
+    color: #FFFFFF;
+}
+
+.menu-list {
+    display: flex;
+    align-items: center;
+    color: #FFFFFF;
+    gap: 30px;
+    font-family: 'Basis Grotesque Pro', sans-serif;
+}
+
+.menu-list-item {
+    color: #FFFFFF;
+}
+
+.color-menu-text {
+    color: #FFFFFF;
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.news-item {
+    color: #F2994A;
+}
+
+/* money section */
+
+.container-money {
+    width: 630px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.money-section {
+    background-color: #ECF2FA;
+    padding-bottom: 44px;
+}
+
+.money-info-container {
+    display: grid;
+    grid-auto-flow: column;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    padding-top: 24px;
+}
+
+.cryptocurrencies-item {
+    background-color: #ffffff;
+    padding-bottom: 30px;
+}
+
+.news-item-block {
+    background-color: #ffffff;
+}
+
+.money-menu {
+    display: flex;
+    gap: 4px;
+    margin-top: 30px;
+}
+
+.scalability-article h1 {
+    width: 610px;
+    margin-right: 77px;
+    margin-top: 24px;
+    font-weight: 700;
+    font-size: 30px;
+    line-height: 130%;
+    letter-spacing: 0%;
+}
+
+.date {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 150%;
+    letter-spacing: 0px;
+    color: #50739F;
+    margin-top: 16px;
+}
+
+.text {
+    margin-top: 16px;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 130%;
+    letter-spacing: 0px;
+    color: #02234D;
+}
+
+.bitcoin-img {
+    margin-top: 24px;
+}
+
+.blockchain-base-layer {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 130%;
+    letter-spacing: 0px;
+    color: #02234D;
+    margin-top: 24px;
+}
+
+.layered-architecture {
+   font-weight: 400;
+   font-size: 16px; 
+   line-height: 130%;
+   letter-spacing: 0px;
+   color: #02234D;
+   margin-top: 30px;
+}
+
+.more-news-container {
+    width: 630px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 30px;
+    padding-right: 30px;
+}
+
+.diplomatic-reaction {
+    width: 270px;
+}
+
+.more-news {
+    margin-top: 30px;
+    font-weight: 700;
+    font-size: 30px;
+    line-height: 130%;
+    letter-spacing: 0%;
+}
+
+.defense-news {
+    display: flex;
+    gap: 25px;
+    margin-top: 15px;
+}
+
+.horizontal-line {
+   height: 2px;
+   width: 100%; 
+   background-color: #E6E9EE; 
+   margin: 20px 0;
+}
+
+.defense-news-title {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 130%;
+    letter-spacing: 0%;
+}
+
+.news-response {
+    padding-top: 16px;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #535263;
+    width: 300px;
+}
+
+.date-item {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    padding-top: 16px;
+}
+
+.date-text {
+    color: #B4B7C1;
+}
+
+/* footer */
+
+.footer {
+    background-color: #000D1F;
+    color: #FFFFFF;
+}
+
+.site-footer {
+    padding-top: 48px;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 150%;
+    letter-spacing: 0px;
+}
